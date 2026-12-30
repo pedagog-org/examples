@@ -1,0 +1,78 @@
+# Builds each example and runs its reference solution through pedagog's
+# `cargo xtask validate`, with docker on a standard runner: on a pull request,
+# the examples it changes; every week, all of them on x86-64 and arm64.
+# It doesn't check Kaniko, network policies or pod limits: pedagog's kind e2e
+# and `cargo xtask review --assignment examples/<name>` do.
+name: Check
+
+on:
+  pull_request:
+  schedule:
+    # Mondays: base images drift as their upstream packages change.
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      pedagog-ref:
+        description: The pedagog branch, tag or commit to build with (for an example that needs unmerged pedagog work)
+        default: main
+      arm64:
+        description: Also run on arm64
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  # The runners have docker; xtask uses podman unless told otherwise.
+  PEDAGOG_ENGINE: docker
+
+jobs:
+  validate:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: >-
+          ${{ fromJSON((github.event_name == 'schedule' || inputs.arm64)
+          && '["ubuntu-latest","ubuntu-24.04-arm"]' || '["ubuntu-latest"]') }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: pedagog-org/pedagog
+          ref: ${{ inputs.pedagog-ref || 'main' }}
+          path: pedagog
+          # The recipes and the test frameworks; examples is opt-in and comes next.
+          submodules: true
+
+      # This commit of the examples, where pedagog's submodule would be.
+      - uses: actions/checkout@v7
+        with:
+          path: pedagog/examples
+          # --since needs the base branch's history.
+          fetch-depth: 0
+
+      - run: rustup show
+        working-directory: pedagog
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: pedagog
+
+      - name: Validate the changed examples
+        if: github.event_name == 'pull_request'
+        working-directory: pedagog
+        run: cargo xtask validate --since "origin/$BASE"
+        env:
+          BASE: ${{ github.base_ref }}
+
+      - name: Validate every example
+        if: github.event_name != 'pull_request'
+        working-directory: pedagog
+        run: cargo xtask validate --all

@@ -83,8 +83,21 @@ From a pedagog checkout:
 
 ```sh
 cargo xtask examples                         # fetch examples/ at the pinned commit
+cargo xtask validate examples/<name>         # build it and run its solution (docker or podman)
 cargo xtask kind-as me upload examples/<name> -c demo --wait   # upload it to a local kind cluster
 ```
+
+## Checks
+
+- **Pull requests:** each one builds and validates the examples it changes (their reference
+  solution must pass), on a standard x86-64 runner with docker, through pedagog's
+  `cargo xtask validate`.
+- **Weekly:** every example, on x86-64 and on arm64, since base images drift as their
+  upstream packages change.
+- **By hand:** any run can name a pedagog branch (`pedagog-ref`), for an example that needs
+  unmerged pedagog work.
+- **Not checked here:** Kaniko, network policies and pod limits. pedagog's own tests, its
+  kind e2e and `cargo xtask review --assignment examples/<name>` are the full check.
 
 ## Merging
 
