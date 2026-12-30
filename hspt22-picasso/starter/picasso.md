@@ -1,10 +1,8 @@
-# Problematic Picasso
+# Problematic Picasso (`picasso`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `picasso`
 
 Picasso’s daughter and protégé, Katie, has just finished painting several masterpieces and she is
 ready to sell them to the highest bidder. Well, there are only two bidders worthy of purchasing

@@ -1,10 +1,8 @@
-# The Queen’s Reign
+# The Queen’s Reign (`queen`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `queen`
 
 Beth has recently started playing chess, and unsurprisingly, has ever since been fascinated by the
 chess piece known as the queen. Who wouldn’t be? The piece can travel in all 8 directions

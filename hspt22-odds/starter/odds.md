@@ -1,10 +1,8 @@
-# What are the Odds?
+# What are the Odds? (`odds`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `odds`
 
 Malachi and his robot friend Robette are bored one afternoon and have a sudden and deep desire
 to analyze strings of characters. So, they invent a game nicknamed the “Unicode Character

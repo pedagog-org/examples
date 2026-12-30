@@ -1,10 +1,8 @@
-# Catching Those Zs!
+# Catching Those Zs! (`sleep`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `sleep`
 
 Dr. Doofenshmirtz has finished his latest invention: the Sleep-Inator!
 

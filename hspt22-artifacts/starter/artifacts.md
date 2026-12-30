@@ -1,10 +1,8 @@
-# Arcane Artifacts
+# Arcane Artifacts (`artifacts`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `artifacts`
 
 Rumor has it that there is a set of arcane artifacts which hold unimaginable power. Marcus, a
 prestigious treasure hunter, is determined to collect them. These artifacts, however, are quite

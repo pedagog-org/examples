@@ -1,10 +1,8 @@
-# Campus Parade
+# Campus Parade (`parade`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `parade`
 
 An annual parade is taking place on the UCF campus. Each year, a line of $n$ people, numbered
 from 1 to $n$ from front to back, marches through campus. Initially, the line begins in

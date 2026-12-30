@@ -1,10 +1,8 @@
-# Let’s Groove
+# Let’s Groove (`groove`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `groove`
 
 DJ Saturday Nite loves writing music for improvised song and dance numbers in high schools
 across America. She isn't afraid to make her music wild and exciting, although it is

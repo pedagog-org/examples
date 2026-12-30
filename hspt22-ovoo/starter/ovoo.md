@@ -1,10 +1,8 @@
-# Ovoo? What’s That?
+# Ovoo? What’s That? (`ovoo`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `ovoo`
 
 An Ovoo (oh-voo) is a sacred stone heap that serves as an altar or shrine in Mongolian folk
 religion. (Fictional information starts here). Each Mongolian clan constructs their own Ovoos.

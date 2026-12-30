@@ -1,10 +1,8 @@
-# Astronomy Rules!
+# Astronomy Rules! (`astronomy`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `astronomy`
 
 Geoff, a student attending the University of Crispy Fries, recently aced his astronomy class.
 Obviously, he is now a well-renowned expert in the field. During his studies, he found that if the

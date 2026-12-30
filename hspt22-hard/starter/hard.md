@@ -1,10 +1,8 @@
-# A Very Hard Problem
+# A Very Hard Problem (`hard`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `hard`
 
 Jenna is the president of her school’s Chemistry Bowl team, and one of her duties is to compile
 the list of practice problems her team will solve to train for the upcoming tournament. She wrote

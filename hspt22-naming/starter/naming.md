@@ -1,10 +1,8 @@
-# Team Naming
+# Team Naming (`naming`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `naming`
 
 Jacob, Daniel, and Lior are very excited to be on a team this year! Just one problem, though:
 They don’t have a team name. They considered choosing a random proper noun out of the

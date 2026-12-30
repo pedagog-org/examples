@@ -1,10 +1,8 @@
-# Dog Drama
+# Dog Drama (`dog`)
 
 > © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
-
-Filename: `dog`
 
 You were walking your dog when suddenly you got a very important phone call! You stop in the
 middle of a park to take it, while your dog runs around you as you hold her leash.
