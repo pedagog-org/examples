@@ -1,6 +1,6 @@
 # What are the Odds? (`odds`)
 
-> © University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
+> Copyright University of Central Florida, HSPT 2022 (the 36th Annual UCF High School Programming Tournament)\
 > Rewritten in Markdown from the problem set:\
 > <https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt>
 

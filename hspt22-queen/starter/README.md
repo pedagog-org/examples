@@ -16,4 +16,4 @@ g++ -std=c++17 -O2 -o queen queen.cpp     # or: gcc -std=c17 -O2 -o queen queen.
 ./queen < sample.in
 ```
 
-© University of Central Florida, from the tournament's archive: https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt
+Copyright University of Central Florida, from the tournament's archive: https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt

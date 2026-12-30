@@ -56,7 +56,7 @@ README credits its source:
 - `hspt22-*/`: problems from the 36th Annual University of Central Florida High School
   Programming Tournament (2022), from the tournament's archive
   (https://hspt.ucfprogrammingteam.org/index.php/past-contests/past-problem-sets-hspt): the
-  statements (rewritten in Markdown), samples, judge data and solutions. © University of
+  statements (rewritten in Markdown), samples, judge data and solutions. Copyright University of
   Central Florida. All rights reserved.
 
 ## What may be published here
