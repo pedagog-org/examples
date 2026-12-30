@@ -1,5 +1,5 @@
 # Builds each example and runs its reference solution through pedagog's
-# `cargo xtask validate`, with docker on a standard runner: on a pull request,
+# `cargo xtask validate`, with podman on a standard runner: on a pull request,
 # the examples it changes; every week, all of them on x86-64 and arm64.
 # It doesn't check Kaniko, network policies or pod limits: pedagog's kind e2e
 # and `cargo xtask review --assignment examples/<name>` do.
@@ -29,8 +29,10 @@ concurrency:
 
 env:
   CARGO_TERM_COLOR: always
-  # The runners have docker; xtask uses podman unless told otherwise.
-  PEDAGOG_ENGINE: docker
+  # The recipes' steps read /pedagog/recipes and /pedagog/ingredients while
+  # they build, which `podman build --volume` mounts and docker can't. The
+  # runners have podman (x86-64 5.x, arm64 4.9).
+  PEDAGOG_ENGINE: podman
 
 jobs:
   validate:
