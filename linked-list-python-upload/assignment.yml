@@ -3,7 +3,7 @@
 # solution; tests/ run against solution/ at build time to validate the
 # assignment, and against each submission at grading time.
 # Student code runs in its own process as the `runner` user (isolation:
-# process is the default), so it can't read the tests.
+# isolated is the default), so it can't read the tests.
 id: linked-list-python-upload
 name: Linked List (Python, upload)
 environment:
